@@ -1,0 +1,63 @@
+{
+  "version": 8,
+  "files": {
+    "cli.py": {
+      "status": "completed",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 1
+    },
+    "core.py": {
+      "status": "completed",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 1
+    },
+    "link_validator.py": {
+      "status": "skipped",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 2
+    },
+    "output_writer.py": {
+      "status": "completed",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 1
+    },
+    "config_manager.py": {
+      "name": "config_manager.py",
+      "module": "config",
+      "status": "completed",
+      "dependencies": [],
+      "failures": 1
+    },
+    "data_models.py": {
+      "name": "data_models.py",
+      "module": "models",
+      "status": "completed",
+      "dependencies": [],
+      "failures": 1
+    },
+    "html_parser.py": {
+      "name": "html_parser.py",
+      "module": "core",
+      "status": "completed",
+      "dependencies": [
+        "beautifulsoup4",
+        "data_models.py"
+      ],
+      "failures": 1
+    },
+    "bookmark_statistics.py": {
+      "name": "bookmark_statistics.py",
+      "module": "output",
+      "status": "completed",
+      "dependencies": [
+        "data_models.py"
+      ],
+      "failures": 1
+    }
+  },
+  "last_updated": "2026-05-28T13:27:28.760988"
+}
